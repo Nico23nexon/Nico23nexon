@@ -10,9 +10,7 @@ Open to summer internships or part-time roles in software development, DevOps or
 
 **Automation:** n8n · Microsoft Power Automate
 
-## Experience & Projects
-
-- **Internship at Advanced Commerce Labs (2025):** Developed a website scraper with Java & Spring Boot and built automation workflows using n8n and Power Automate.
+## Projects
 - **Personal Projects:** Headless Debian Homelab (Docker, media automation); experiments with local AI models (Ollama); ongoing school and side projects in Python, C# and Luau.
 
 ## Interests
@@ -21,7 +19,7 @@ Software development · Linux systems · Cybersecurity & penetration testing · 
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/your-linkedin-username)  
+[LinkedIn]([https://www.linkedin.com/in/your-linkedin-username](https://www.linkedin.com/in/nicolas-bischof-1056843a7/))  
 <!-- Replace with your actual LinkedIn URL. Email can be added here if desired. -->
 
 ---
