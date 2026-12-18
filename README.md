@@ -19,7 +19,7 @@ Software development · Linux systems · Cybersecurity & penetration testing · 
 
 ## Contact
 
-[LinkedIn]([https://www.linkedin.com/in/nicolas-bischof-1056843a7/])  
+[LinkedIn](https://www.linkedin.com/in/nicolas-bischof-1056843a7/)  
 <!-- Replace with your actual LinkedIn URL. Email can be added here if desired. -->
 
 ---
